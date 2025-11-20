@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "709527501291",
+    "project_id": "vlabapp-3f92e",
+    "storage_bucket": "vlabapp-3f92e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709527501291:android:87368b23891d0e784281ae",
+        "android_client_info": {
+          "package_name": "com.vlabapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "709527501291-g517all79s40ij6n50id1htl0qdg8l8d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vlabapp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "709527501291-qfpq98i9sk182s7pv68v87uu3if18b6j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyEXqtXAw4r44MHD0bLg8csekIaFbtnwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "709527501291-qfpq98i9sk182s7pv68v87uu3if18b6j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
